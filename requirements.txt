@@ -1,0 +1,4 @@
+python-telegram-bot==20.3
+fuzzywuzzy[speedup]==0.18.0
+apscheduler==3.10.4
+pytz
